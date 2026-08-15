@@ -1,0 +1,7 @@
+{
+  "name": "web-csv-dashboard",
+  "title": "Web Csv Dashboard",
+  "kind": "web",
+  "index": 163,
+  "description": "A functional browser based web csv dashboard project with interactive inputs and visible calculated results."
+}
